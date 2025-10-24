@@ -15,7 +15,7 @@ public class Airplane {
 
   public void checkFlightStatus() {
     if (isDelay) {
-      System.out.println("Flight " + flightNumber + " to " + destination + " is delayed.");
+      System.out.println("Flight to " + flightNumber + " to " + destination + " is delayed.");
     } else {
       System.out.println("Flight " + flightNumber + " to " + destination + " is not delayed.");
     }
